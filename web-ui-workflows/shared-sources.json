@@ -7,8 +7,8 @@
   "references/component-styles.md": {
     "repository": "ai-agent-config",
     "path": "claude/skills/web-ui-workflows/references/component-styles.md",
-    "sha256": "204ff7233d9f243a663b152f9f1b4d0ce45ec15b629b1044720ba2c72ef90d4b",
-    "source_sha256": "204ff7233d9f243a663b152f9f1b4d0ce45ec15b629b1044720ba2c72ef90d4b"
+    "sha256": "c3748fa3cd4d5e36dad43ca9e1007b1daf6b6099f5f6b05c501e27f48b140c3d",
+    "source_sha256": "c3748fa3cd4d5e36dad43ca9e1007b1daf6b6099f5f6b05c501e27f48b140c3d"
   },
   "scripts/component_styles.py": {
     "repository": "ai-agent-config",

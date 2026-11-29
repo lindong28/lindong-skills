@@ -94,6 +94,8 @@ description: "浏览、挑选与复用 Template Planet Web UI 模板，或在模
 
 ## 维护
 
+梳理组件类型、减少重复、改进开发者查找入口时，按[组件目录治理](component-catalog-maintenance.md)办理。
+
 独立组件及变体按 [组件维护](component-styles.md) 更新同一目录，新增替代不自动改变默认。具体内容变更经授权和验证后沿模板仓流程直接发布。
 
 从真实参照或已采用设计提炼模板进入 [create-ui-template](create-ui-template.md)，该入口拥有来源到模板的提炼过程；本节拥有入库与维护规则。接收场景创建流程或应用反馈时，先核下节的收录依据，再确定层级，与已有定义比较后复用、更新或新增。

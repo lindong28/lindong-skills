@@ -5,6 +5,8 @@ description: "设计、开发与优化 Web UI：直接按 Template Planet 模板
 
 # web-ui-workflows
 
+为页面选组件时，从同版 `/api/webui/components/v1/roles.json` 查用途，再打开候选的 `definition`。摘要与单项给出的版本一致即可应用；旧版入口和项目覆盖见[组件样式](references/component-styles.md)。
+
 公开分发版保留七个工作流，模板定义仍从 Template Planet 当前 API 或用户授权的本地模板仓读取。执行前读 [宿主与运行环境](references/portable-runtime.md)，解析实际目录与工具；无需作者的 user-scope 配置。即使刚取得的 skill 尚未被宿主重新扫描，本次会话仍可直接读取本文件及命中的 reference 执行。
 
 新建或整体改进单产品宣传首页时，读取 [单产品介绍与上手](references/design-ui/product-introduction.md)，将产品价值、具体场景、设计依据和实际画面衔接起来；局部改动保持原范围，指定品牌与风格继续优先。
@@ -20,7 +22,7 @@ description: "设计、开发与优化 Web UI：直接按 Template Planet 模板
 | `adapt-reference-ui` | 基于认可的参照产品研究真实 Web UI，改进目标产品的适用功能，按需交接模板提炼 | 仅研究时止于对照与建议；单页视觉对齐走 `design-ui`，不因有参照就扩大任务 | [references/adapt-reference-ui.md](references/adapt-reference-ui.md) |
 | `design-ui` | 新建或改进界面，确定布局、视觉系统与样式参数，或对齐参照产品 | 局部宽度问题只读 L0；孤立 layout bug 按普通修复处理，不扩展为整页重设计 | [references/design-ui.md](references/design-ui.md) |
 | `review-ui` | 评审网页、页面或组件的设计和可用性，交付问题、记分卡与改进计划 | 判断与建议不自动授权实施修复；产品级真实试用走 `product-ux-workflows` | [references/review-ui.md](references/review-ui.md) |
-| `manage-ui-templates` | 挑选、比较、收藏模板，维护复用反馈及产品类评价维度、取向和参照 | 当次选用不等于长期批准；应用到页面时交给 `apply-ui-template` | [references/manage-ui-templates.md](references/manage-ui-templates.md) |
+| `manage-ui-templates` | 梳理组件类型与样式；挑选、比较、收藏模板，维护复用反馈及产品类评价维度、取向和参照 | 当次选用不等于长期批准；应用到页面时交给 `apply-ui-template` | [references/manage-ui-templates.md](references/manage-ui-templates.md) |
 | `optimize-images` | 引入、替换或优化网页图片及 CSS 背景，检查显示、加载和缓存 | 只处理本次图片；已有合适产物可保留，不自动启动整站设计或性能审计 | [references/optimize-images.md](references/optimize-images.md) |
 
 从上下文取得目标页面或组件、读者任务、已有设计约束及参照；图片任务还需实际资源和显示用途，模板任务需区分当次复用与长期收藏。只补问会影响当前执行的缺失信息。设计或改变对象比较任务时，先按 [按可见属性比较对象](references/reading-principles.md#按可见属性比较对象) 比较排序入口与独立字段的呈现，并将同一任务接到实际使用验证。含对象导航、关系图或宽表的交互报告先按 `design-ui` 的 L0 选择布局，不因名称含“报告”就套用散文布局。

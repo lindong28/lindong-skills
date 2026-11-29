@@ -7,8 +7,8 @@
   "references/component-styles.md": {
     "repository": "ai-agent-config",
     "path": "claude/skills/web-ui-workflows/references/component-styles.md",
-    "sha256": "7e000d61536d2ec487e53781ef2e76129ff9203093e96812469d1aff047fce55",
-    "source_sha256": "07301e67af582ebf9db595371c0cf86d17b122a95ba2aa4dadfaf541a3b23114"
+    "sha256": "20c82288055696a0c79ce4fb826dfbabcb9523527fba938ddb3b5bd13ede9d43",
+    "source_sha256": "20c82288055696a0c79ce4fb826dfbabcb9523527fba938ddb3b5bd13ede9d43"
   },
   "scripts/component_styles.py": {
     "repository": "ai-agent-config",
@@ -30,5 +30,11 @@
     "repository": "ai-agent-config",
     "path": "claude/skills/web-ui-workflows/references/design-ui/product-introduction.md",
     "sha256": "d032cd839c8273882e040f54bc156791e3cafd408cb213ab34bfec0c540421a3"
+  },
+  "references/component-catalog-maintenance.md": {
+    "repository": "ai-agent-config",
+    "path": "claude/skills/web-ui-workflows/references/component-catalog-maintenance.md",
+    "sha256": "a7350e04bdb92172e40d48da21c9966996895cae4e7006a77782fcaef53dc212",
+    "source_sha256": "a7350e04bdb92172e40d48da21c9966996895cae4e7006a77782fcaef53dc212"
   }
 }

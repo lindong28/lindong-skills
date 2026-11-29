@@ -34,7 +34,7 @@
   "references/component-catalog-maintenance.md": {
     "repository": "ai-agent-config",
     "path": "claude/skills/web-ui-workflows/references/component-catalog-maintenance.md",
-    "sha256": "a7350e04bdb92172e40d48da21c9966996895cae4e7006a77782fcaef53dc212",
-    "source_sha256": "a7350e04bdb92172e40d48da21c9966996895cae4e7006a77782fcaef53dc212"
+    "sha256": "2731b842f06eae0983a4b12eeaaeebf4b6802ba355504860b26715c6fe8f23ec",
+    "source_sha256": "2731b842f06eae0983a4b12eeaaeebf4b6802ba355504860b26715c6fe8f23ec"
   }
 }

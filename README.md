@@ -22,4 +22,4 @@ git clone https://github.com/lindong28/lindong-skills
 
 整仓按 [AGPL-3.0](LICENSE) 分发；`html-imagegen/vendor/guizang/` 为上游 [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) 的字节快照，保留其自带的 LICENSE 与 COMMERCIAL_LICENSING.md，来源与版本见 `html-imagegen/UPSTREAM.md`。
 
-当前镜像自 prompt-templates `26e82eac46b3f8886e0f14f451591a523f350dee`（各 skill 目录的 `.mirror-source` 记录同一值）。
+当前镜像自 prompt-templates `a890ba94c079e3cea17f1e6f86c36779b2d4763e`（各 skill 目录的 `.mirror-source` 记录同一值）。
